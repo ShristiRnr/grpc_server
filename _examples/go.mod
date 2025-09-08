@@ -1,6 +1,6 @@
 module github.com/99designs/gqlgen/_examples
 
-go 1.23.8
+go 1.24.0
 
 toolchain go1.24.2
 
@@ -15,8 +15,7 @@ require (
 	github.com/stretchr/testify v1.10.0
 	github.com/vektah/dataloaden v0.3.0
 	github.com/vektah/gqlparser/v2 v2.5.24
-	golang.org/x/sync v0.13.0
-
+	golang.org/x/sync v0.17.0
 )
 
 require (
